@@ -1,0 +1,10 @@
+{
+  "game": "the-sims/c",
+  "title": "The Sims Dreamport in C",
+  "author": "SofiaGenchi",
+  "repository": "SofiaGenchi/dreamports",
+  "branch": "feat/1826-main-menu",
+  "commit": "64820efcbdf5f0d4bf794ab59429ce1c81398474",
+  "made": "2026-11-30T23:23:52.724Z",
+  "about": "The main menu was played on the original to find the functions it runs, and the first 24 of them are written in C, each proven against the original."
+}
