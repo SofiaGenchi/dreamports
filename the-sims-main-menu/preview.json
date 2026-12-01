@@ -1,0 +1,10 @@
+{
+  "game": "the-sims/c",
+  "title": "The Sims Dreamport in C",
+  "author": "SofiaGenchi",
+  "repository": "SofiaGenchi/dreamports",
+  "branch": "feat/1826-main-menu-next",
+  "commit": "680556b577e5ae3bfcebb443b196fde82fb4197f",
+  "made": "2026-12-01T13:08:47.690Z",
+  "about": "The next 100 small functions the main menu runs are written in C, each proven to leave the same memory as the original. The main menu now has 124 of its 1,099 functions proven."
+}
