@@ -4,7 +4,7 @@
   "author": "SofiaGenchi",
   "repository": "SofiaGenchi/dreamports",
   "branch": "feat/1826-main-menu-fourth-wave",
-  "commit": "d10ce5b021c847d41c9d55bb026a6fe84e3528cc",
-  "made": "2026-12-03T14:41:30.425Z",
-  "about": "The Sims's next 21 small functions of the main menu are written in C, each proven to leave the same memory as the original's. The main menu now has 192 of its 1,099 functions proven."
+  "commit": "bff9d8713accb7fe2030984d1749d391e17dcc6e",
+  "made": "2026-12-03T17:37:24.715Z",
+  "about": "The Sims's next 58 functions of the main menu are written in C, each proven to leave the same memory as the original's, with a fix to the PlayStation 2's function check that lets loops and pointers that belong together be proven."
 }
