@@ -1,0 +1,10 @@
+{
+  "game": "the-sims/c",
+  "title": "The Sims Dreamport in C",
+  "author": "SofiaGenchi",
+  "repository": "SofiaGenchi/dreamports",
+  "branch": "feat/1827-making-a-sim-recording",
+  "commit": "c327a76342f647b27958f963dcbcc4a052bd0b00",
+  "made": "2026-12-03T15:17:47.983Z",
+  "about": "The Sims's first 46 functions of making a Sim for Get a Life are written in C, each proven to leave the same memory as the original's. Making a Sim now has 46 of its 341 functions proven."
+}
