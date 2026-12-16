@@ -1,0 +1,10 @@
+{
+  "game": "the-sims/c",
+  "title": "The Sims Dreamport in C",
+  "author": "SofiaGenchi",
+  "repository": "SofiaGenchi/dreamports",
+  "branch": "feat/1826-main-menu-fifth-wave",
+  "commit": "8fb3fb078e9e54f65b5cf5e513cf8fa438c65158",
+  "made": "2026-12-16T14:52:42.579Z",
+  "about": "Nine more functions of The Sims's main menu are written in C, each proven by leaving the same memory as the original's over every path."
+}
